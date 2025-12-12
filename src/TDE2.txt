@@ -1,0 +1,17 @@
+a) Uso da macro 'PROCESS()'
+
+Função: Define e declara um processo no Contiki.
+Parâmetros:
+-'process_name': Nome do processo, usado para referenciá-lo.
+-'process_description': String descritiva do processo, usada para depuração e documentação.
+
+b) Uso das macros 'PROCESS_BEGIN()' e 'PROCESS_END()'
+
+-'PROCESS_BEGIN()': Inicializa o estado do processo e deve ser chamada no início da definição do thread do processo.
+-'PROCESS_END()': Indica o final da definição do thread do processo e libera recursos alocados.
+
+c) Função da macro 'AUTOSTART_PROCESSES()'
+
+Função: Inicia automaticamente uma lista de processos ao iniciar o sistema Contiki.
+Parâmetros: Lista de ponteiros para processos que devem ser iniciados automaticamente.
+
